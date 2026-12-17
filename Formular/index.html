@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bewerbungsformular für Praktikumsstellen">
+  <title>Praktikum | Bewerbung einreichen</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Hauptnavigation">
+      <div class="container">
+        <a class="navbar-brand" href="main.html" aria-label="Zur Homepage"><span class="brand-mark">&lt;/&gt;</span> studio<span class="brand-dot">.</span></a>
+        <div class="d-flex align-items-center gap-4">
+          <a class="home-link" href="main.html"><i class="bi bi-arrow-left"></i> Zur Homepage</a>
+          <span class="nav-context"><i class="bi bi-arrow-up-right"></i> Wir freuen uns auf dich</span>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Praktikum 2025</p>
+          <h1 id="page-title">Dein nächster<br><em>Schritt</em> beginnt hier.</h1>
+          <p class="hero-text">Du möchtest lernen, mitgestalten und über dich hinauswachsen? Erzähl uns von dir – wir sind gespannt auf deine Bewerbung.</p>
+          <a class="hero-link" href="#bewerbung">Jetzt bewerben <i class="bi bi-arrow-down"></i></a>
+        </div>
+      </div>
+    </section>
+    <section class="form-section" id="bewerbung" aria-labelledby="form-title">
+      <div class="container form-container">
+        <div class="section-intro">
+          <div><p class="eyebrow green"><span></span> Deine Bewerbung</p><h2 id="form-title">Erzähl uns<br><em>mehr</em> von dir.</h2></div>
+          <p class="intro-note">Fülle das Formular aus und sende uns deine Unterlagen. Die mit <span aria-hidden="true">*</span> markierten Felder sind Pflichtfelder.</p>
+        </div>
+        <form class="application-form needs-validation" action="https://webhook.site/32aebb64-1b6c-481e-8133-1dd373da1fb3" method="post" enctype="multipart/form-data" novalidate>
+          <fieldset>
+            <legend><span class="step">01</span> Persönliche Angaben</legend>
+            <div class="row g-4">
+              <div class="col-md-4"><label for="geschlecht" class="form-label">Geschlecht <span>*</span></label><select class="form-select" id="geschlecht" required><option value="" selected disabled>Bitte auswählen</option><option>Weiblich</option><option>Männlich</option><option>Divers</option><option>Keine Angabe</option></select><div class="invalid-feedback">Bitte wähle eine Option.</div></div>
+              <div class="col-md-4"><label for="vorname" class="form-label">Vorname <span>*</span></label><input type="text" class="form-control" id="vorname" autocomplete="given-name" required><div class="invalid-feedback">Bitte gib deinen Vornamen ein.</div></div>
+              <div class="col-md-4"><label for="nachname" class="form-label">Nachname <span>*</span></label><input type="text" class="form-control" id="nachname" autocomplete="family-name" required><div class="invalid-feedback">Bitte gib deinen Nachnamen ein.</div></div>
+              <div class="col-md-7"><label for="strasse" class="form-label">Strasse und Nr. <span>*</span></label><input type="text" class="form-control" id="strasse" autocomplete="street-address" required><div class="invalid-feedback">Bitte gib deine Adresse ein.</div></div>
+              <div class="col-sm-4 col-md-2"><label for="plz" class="form-label">PLZ <span>*</span></label><input type="text" inputmode="numeric" pattern="[0-9]{4}" class="form-control" id="plz" autocomplete="postal-code" required><div class="invalid-feedback">4 Ziffern erforderlich.</div></div>
+              <div class="col-sm-8 col-md-3"><label for="ort" class="form-label">Ort <span>*</span></label><input type="text" class="form-control" id="ort" autocomplete="address-level2" required><div class="invalid-feedback">Bitte gib deinen Ort ein.</div></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step">02</span> Kontakt &amp; Erreichbarkeit</legend>
+            <div class="row g-4">
+              <div class="col-md-5"><label for="email" class="form-label">E-Mail-Adresse <span>*</span></label><input type="email" class="form-control" id="email" autocomplete="email" placeholder="name@beispiel.ch" required><div class="invalid-feedback">Bitte gib eine gültige E-Mail-Adresse ein.</div></div>
+              <div class="col-md-4"><label for="telefon" class="form-label">Handy-Nummer <span>*</span></label><input type="tel" class="form-control" id="telefon" autocomplete="tel" placeholder="079 123 45 67" required><div class="invalid-feedback">Bitte gib deine Telefonnummer ein.</div></div>
+              <div class="col-md-3"><label for="geburtsdatum" class="form-label">Geburtsdatum <span>*</span></label><input type="date" class="form-control" id="geburtsdatum" required><div class="invalid-feedback">Bitte wähle dein Geburtsdatum.</div></div>
+              <div class="col-md-6"><label for="kontaktart" class="form-label">Bevorzugte Kontaktaufnahme <span>*</span></label><select class="form-select" id="kontaktart" required><option value="" selected disabled>Wie dürfen wir dich kontaktieren?</option><option>E-Mail</option><option>Telefon</option><option>Video-Call</option></select><div class="invalid-feedback">Bitte wähle eine Kontaktart.</div></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span class="step">03</span> Deine Unterlagen</legend>
+            <div class="row g-4">
+              <div class="col-12"><label for="motivation" class="form-label">Motivationsschreiben <span>*</span></label><textarea class="form-control" id="motivation" rows="6" minlength="50" placeholder="Was möchtest du bei uns lernen? Was begeistert dich?" required></textarea><div class="form-hint">Mindestens 50 Zeichen <span id="char-count">0 / 50</span></div><div class="invalid-feedback">Dein Motivationsschreiben sollte mindestens 50 Zeichen enthalten.</div></div>
+              <div class="col-md-6"><label for="lebenslauf" class="form-label">Lebenslauf (PDF) <span>*</span></label><div class="upload-box"><i class="bi bi-file-earmark-arrow-up"></i><div><strong>PDF hier ablegen</strong><small>oder Datei auswählen · max. 5 MB</small></div><input type="file" class="form-control" id="lebenslauf" accept="application/pdf,.pdf" required></div><div class="invalid-feedback">Bitte lade deinen Lebenslauf als PDF hoch.</div></div>
+              <div class="col-md-6"><label for="portfolio" class="form-label">Link zu deinem Portfolio</label><div class="input-with-icon"><i class="bi bi-link-45deg"></i><input type="url" class="form-control" id="portfolio" placeholder="https://deinportfolio.ch"></div><div class="invalid-feedback">Bitte gib eine gültige URL ein.</div></div>
+            </div>
+          </fieldset>
+          <div class="privacy-box"><div class="form-check"><input class="form-check-input" type="checkbox" id="datenschutz" required><label class="form-check-label" for="datenschutz">Ich habe die <a href="https://example.com/datenschutz" target="_blank" rel="noreferrer">Datenschutzbestimmungen</a> gelesen und akzeptiere sie. <span>*</span></label><div class="invalid-feedback">Bitte akzeptiere die Datenschutzbestimmungen.</div></div></div>
+          <div class="submit-row"><p><i class="bi bi-shield-check"></i> Deine Daten werden vertraulich behandelt.</p><button class="btn btn-submit" type="submit">Bewerbung absenden <i class="bi bi-send-fill"></i></button></div>
+          <div class="alert alert-success d-none" role="status">Danke! Deine Bewerbung wurde erfolgreich vorbereitet.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><span>studio<span class="brand-dot">.</span></span><span>© 2025 · Praktikumsbewerbung</span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
